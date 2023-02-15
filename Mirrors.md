@@ -4,17 +4,18 @@ ____________________________________
 
 The first step is to edit Pacman config file. This file is stocked in /etc directory. 
 
-`cat /etc/pacman.conf`
+`nano /etc/pacman.conf`
 
 In this file, you will find some lines that looks like that:
-`[core]`
 
+`[core]`
 `Include = /etc/pacman.d/mirrorlist`
 
 All you have to do is to add this in the file:
-`[AxOS]`
 
+`[axos]`
 `Server = https://levraiardox.github.io/AxMirrors/x86_64`
+
 Then save ans quit this file.
 
 ***2- Refreshing Pacman***
