@@ -14,7 +14,7 @@ In this file, you will find some lines that looks like that:
 All you have to do is to add this in the file:
 
 * `[axos]`
-* `Server = https://levraiardox.github.io/AxMirrors/x86_64`
+* `Server = https://levraiardox.github.io/AxMirrors/$arch`
 
 Then save ans quit this file.
 
@@ -26,5 +26,5 @@ If 'axos' appears without errors, then it is ok
 
 ____________________________________
 
-If everything is done, then congratulations, you added AxOS's mirrors to your machine :D
+If everything is done, then congratulations, you added AxOS's mirrors to your machine :+1: 
 
